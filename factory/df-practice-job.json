@@ -1,0 +1,16 @@
+{
+	"name": "df-practice-job",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southeastasia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "36c33b4b-eca4-4fe9-9835-5125a52af63b",
+		"tenantId": "660de06e-aa00-4c33-8b93-5042836f2991"
+	}
+}

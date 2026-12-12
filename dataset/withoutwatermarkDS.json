@@ -1,0 +1,17 @@
+{
+	"name": "withoutwatermarkDS",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase2",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "source",
+			"table": "TargetCustomers"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

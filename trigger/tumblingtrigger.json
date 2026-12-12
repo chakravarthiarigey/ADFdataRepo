@@ -1,0 +1,35 @@
+{
+	"name": "tumblingtrigger",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipeline": {
+			"pipelineReference": {
+				"referenceName": "counthowmanyfiles",
+				"type": "PipelineReference"
+			}
+		},
+		"type": "TumblingWindowTrigger",
+		"typeProperties": {
+			"frequency": "Minute",
+			"interval": 15,
+			"startTime": "2026-12-06T01:29:00Z",
+			"delay": "00:01:00",
+			"maxConcurrency": 50,
+			"retryPolicy": {
+				"count": 4,
+				"intervalInSeconds": 30
+			},
+			"dependsOn": [
+				{
+					"type": "TumblingWindowTriggerDependencyReference",
+					"offset": "-0.00:04:00",
+					"referenceTrigger": {
+						"referenceName": "Tumblingwindowtrigger",
+						"type": "TriggerReference"
+					}
+				}
+			]
+		}
+	}
+}

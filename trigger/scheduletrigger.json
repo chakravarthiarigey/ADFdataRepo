@@ -1,0 +1,32 @@
+{
+	"name": "scheduletrigger",
+	"properties": {
+		"description": "Trigger the pipeline every day",
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "schemacheckpipwline",
+					"type": "PipelineReference"
+				}
+			},
+			{
+				"pipelineReference": {
+					"referenceName": "deletelastdatefilespipeline",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Hour",
+				"interval": 12,
+				"startTime": "2026-12-06T00:40:00",
+				"endTime": "2026-12-22T00:00:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}
