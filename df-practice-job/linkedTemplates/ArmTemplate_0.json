@@ -15,6 +15,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'AzureSqlDatabase2'"
 		},
+		"GithubintegrationdemoLS_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'GithubintegrationdemoLS'"
+		},
 		"copyfromsqldbLS_password": {
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'copyfromsqldbLS'"
@@ -42,6 +46,10 @@
 		"AzureSqlDatabase2_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "chakrisqlserver"
+		},
+		"GithubintegrationdemoLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsgen2storacgeacc.dfs.core.windows.net/"
 		},
 		"HttpServer1_properties_typeProperties_url": {
 			"type": "string",
@@ -146,6 +154,23 @@
 					"password": {
 						"type": "SecureString",
 						"value": "[parameters('AzureSqlDatabase2_password')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/GithubintegrationdemoLS')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"type": "AzureBlobFS",
+				"typeProperties": {
+					"url": "[parameters('GithubintegrationdemoLS_properties_typeProperties_url')]",
+					"accountKey": {
+						"type": "SecureString",
+						"value": "[parameters('GithubintegrationdemoLS_accountKey')]"
 					}
 				}
 			},
@@ -580,34 +605,6 @@
 						},
 						"folderPath": "datasciencecsvfiles",
 						"fileSystem": "data-science"
-					},
-					"columnDelimiter": ",",
-					"escapeChar": "\\",
-					"firstRowAsHeader": true,
-					"quoteChar": "\""
-				},
-				"schema": []
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/linkedserviceadls')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/emptyfilesdestDS')]",
-			"type": "Microsoft.DataFactory/factories/datasets",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"linkedServiceName": {
-					"referenceName": "linkedserviceadls",
-					"type": "LinkedServiceReference"
-				},
-				"annotations": [],
-				"type": "DelimitedText",
-				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"folderPath": "notemptyfiles",
-						"fileSystem": "destination-container"
 					},
 					"columnDelimiter": ",",
 					"escapeChar": "\\",

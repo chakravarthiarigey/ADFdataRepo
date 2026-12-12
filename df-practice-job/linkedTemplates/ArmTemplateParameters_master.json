@@ -11,6 +11,9 @@
 		"AzureSqlDatabase2_password": {
 			"value": ""
 		},
+		"GithubintegrationdemoLS_accountKey": {
+			"value": ""
+		},
 		"copyfromsqldbLS_password": {
 			"value": ""
 		},
@@ -31,6 +34,9 @@
 		},
 		"AzureSqlDatabase2_properties_typeProperties_userName": {
 			"value": "chakrisqlserver"
+		},
+		"GithubintegrationdemoLS_properties_typeProperties_url": {
+			"value": "https://adlsgen2storacgeacc.dfs.core.windows.net/"
 		},
 		"HttpServer1_properties_typeProperties_url": {
 			"value": "https://raw.githubusercontent.com/"

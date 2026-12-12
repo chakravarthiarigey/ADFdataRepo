@@ -15,6 +15,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'AzureSqlDatabase2'"
 		},
+		"GithubintegrationdemoLS_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'GithubintegrationdemoLS'"
+		},
 		"copyfromsqldbLS_password": {
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'copyfromsqldbLS'"
@@ -42,6 +46,10 @@
 		"AzureSqlDatabase2_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "chakrisqlserver"
+		},
+		"GithubintegrationdemoLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsgen2storacgeacc.dfs.core.windows.net/"
 		},
 		"HttpServer1_properties_typeProperties_url": {
 			"type": "string",
@@ -104,6 +112,9 @@
 					"AzureSqlDatabase2_password": {
 						"value": "[parameters('AzureSqlDatabase2_password')]"
 					},
+					"GithubintegrationdemoLS_accountKey": {
+						"value": "[parameters('GithubintegrationdemoLS_accountKey')]"
+					},
 					"copyfromsqldbLS_password": {
 						"value": "[parameters('copyfromsqldbLS_password')]"
 					},
@@ -124,6 +135,9 @@
 					},
 					"AzureSqlDatabase2_properties_typeProperties_userName": {
 						"value": "[parameters('AzureSqlDatabase2_properties_typeProperties_userName')]"
+					},
+					"GithubintegrationdemoLS_properties_typeProperties_url": {
+						"value": "[parameters('GithubintegrationdemoLS_properties_typeProperties_url')]"
 					},
 					"HttpServer1_properties_typeProperties_url": {
 						"value": "[parameters('HttpServer1_properties_typeProperties_url')]"
