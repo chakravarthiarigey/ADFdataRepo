@@ -1,0 +1,57 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "df-practice-job"
+		},
+		"AzureBlobStorage1_connectionString": {
+			"value": ""
+		},
+		"AzureSqlDatabase2_password": {
+			"value": ""
+		},
+		"copyfromsqldbLS_password": {
+			"value": ""
+		},
+		"linkedserviceadls_accountKey": {
+			"value": ""
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "charidb-server.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "adf_practice_DB"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_server": {
+			"value": "chakri-sql-server.database.windows.net"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_database": {
+			"value": "azure_sql_database"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_userName": {
+			"value": "chakrisqlserver"
+		},
+		"HttpServer1_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com/"
+		},
+		"copyfromsqldbLS_properties_typeProperties_server": {
+			"value": "chakri-sql-server.database.windows.net"
+		},
+		"copyfromsqldbLS_properties_typeProperties_database": {
+			"value": "azure_sql_database"
+		},
+		"copyfromsqldbLS_properties_typeProperties_userName": {
+			"value": "chakrisqlserver"
+		},
+		"gitlinkedservice_properties_typeProperties_url": {
+			"value": "http://raw.githubusercontent.com"
+		},
+		"linkedserviceadls_properties_typeProperties_url": {
+			"value": "https://adlsgen2storacgeacc.dfs.core.windows.net/"
+		},
+		"eventtrigger_properties_typeProperties_scope": {
+			"value": "/subscriptions/eca798af-5ca4-4efa-a100-46b37d8c6634/resourceGroups/Adfpractice_job/providers/Microsoft.Storage/storageAccounts/adlsgen2storacgeacc"
+		}
+	}
+}
